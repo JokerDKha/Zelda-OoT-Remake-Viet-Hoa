@@ -76,7 +76,7 @@ Gỡ cài đặt: xóa thư mục `romfs` ở trên. Nếu bạn dùng chung v�
 
 Gỡ cài đặt: xóa thư mục `Vietnamese`.
 
-## Chọn ngôn ngữ
+## Chọn ngôn ngữ cho game
 
 - **Văn bản:** đặt ngôn ngữ của máy hoặc giả lập là **English (US)**.
 - **Giọng nói:** trong game, bấm **+ → System → Options → Voice Language → German**. Không mở được menu này khi đang có cắt cảnh hoặc hội thoại.

@@ -1,5 +1,7 @@
 # The Legend of Zelda: Ocarina of Time Remake - Việt hóa + Lồng tiếng
 
+![Màn hình chính bản Việt hóa](images/man-hinh-chinh.jpg)
+
 Bản Việt hóa phi lợi nhuận do **Devil Cat Việt Hóa Team** thực hiện.
 
 - Văn bản do các thành viên trong nhóm dịch
@@ -15,6 +17,14 @@ Tester: David
 Nhóm có dùng AI ở một vài công đoạn hoàn thiện sản phẩm.
 
 Tải bản mới nhất ở mục [Releases](../../releases).
+
+## Hình ảnh trong game
+
+| Hội thoại | Bộ sưu tập |
+| --- | --- |
+| ![Hội thoại tiếng Việt](images/hoi-thoai.jpg) | ![Menu Bộ Sưu Tập](images/bo-suu-tap.jpg) |
+
+![Khu chợ với lời thoại tiếng Việt](images/khu-cho.jpg)
 
 ## Chọn đúng file
 

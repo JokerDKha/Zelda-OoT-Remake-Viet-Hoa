@@ -5,6 +5,9 @@ Bản Việt hóa phi lợi nhuận do **Devil Cat Việt Hóa Team** thực hi�
 - Văn bản do các thành viên trong nhóm dịch
 - Lồng tiếng Việt, giọng được clone từ giọng gốc của game
 - Font chữ và hình ảnh Việt hóa
+Dịch Chính: Pie,HaPham,JokerD
+Kỹ Thuật: JokerD
+Tester: David
 
 Nhóm có dùng AI ở một vài công đoạn hoàn thiện sản phẩm.
 
